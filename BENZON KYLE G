@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ol>
+    <h1>Name: Kyle G. Benzon </h1>
+    
+    <h2>Contact Details: </h2>
+        <p>Phone No.: 09949139589 </p>
+    <h3> My Hobbies: </h3>
+        <p>1. Digital Editing </p>
+        <p>2. Designing Stuffs </p>
+        <p>3. Watching Films </p>
+    <h4>Likes: </h4>
+        <p>1. Playing CODM, Valorant, and Roblox </p>
+        <p>2. Color Greeen </p>
+        <p>3. Drinking Matcha</p>
+    <h5>Dislikes: </h5>
+        <p>1. Watermelon </p>
+        <p>2. Traffic </p>
+        <p>3. Sadly it's Computer Programming </p>
+    <a href="https;//www.facebook.com/kyle.benzon.73"></a>
+    </ol>
+</body>
+</html>
